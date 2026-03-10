@@ -1,0 +1,537 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maison Cherisse – Made for Two ❤</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script defer src="./script.js"></script>
+</head>
+<body>
+
+  <!-- ── Custom Heart Cursor ── -->
+  <div id="cursor-heart">❤</div>
+
+  <!-- ── Global Floating Hearts Layer ── -->
+  <div class="float-layer" aria-hidden="true"></div>
+
+  <!-- ── Hopping Bunny Character ── -->
+  <div class="bunny-hop" aria-hidden="true">🐰</div>
+
+  <!-- ══════════════════════════════════════════
+       1. INTRO / SURPRISE SCREEN
+  ══════════════════════════════════════════ -->
+  <div id="intro" role="dialog" aria-label="Surprise intro">
+    <div class="intro-sparkles" aria-hidden="true"></div>
+    <div class="intro-deco-hearts" aria-hidden="true"></div>
+    <div class="intro-doodles" aria-hidden="true"></div>
+    <div class="intro-deco-ring" aria-hidden="true"></div>
+
+    <h1 class="intro-title">Happy Anniversary<br><span>My Love</span> ❤️</h1>
+    <p class="intro-sub">For the most special person in my universe.</p>
+
+    <p class="intro-note">
+      ✨ I made a tiny world on the internet just for you. ✨
+    </p>
+
+    <button class="intro-btn" id="intro-btn">open the surprise ♡</button>
+
+    <!-- Teddy bear wave -->
+    <div class="intro-bear" aria-hidden="true">🧸</div>
+  </div>
+
+  <!-- ══════════════════════════════════════════
+       MAIN CONTENT (hidden until intro clicked)
+  ══════════════════════════════════════════ -->
+  <div id="main-content">
+
+    <!-- ══════════════════════════════════════════
+         2. LOVE TIMER
+    ══════════════════════════════════════════ -->
+    <section id="timer-section">
+      <div class="timer-hearts" aria-hidden="true"></div>
+
+      <h2 class="section-title">how long we&apos;ve been us <span>♡</span></h2>
+
+      <div class="timer-grid">
+        <div class="timer-unit">
+          <span class="timer-num" id="t-years">00</span>
+          <div class="timer-label">Years</div>
+        </div>
+        <div class="timer-unit">
+          <span class="timer-num" id="t-months">00</span>
+          <div class="timer-label">Months</div>
+        </div>
+        <div class="timer-unit">
+          <span class="timer-num" id="t-days">00</span>
+          <div class="timer-label">Days</div>
+        </div>
+        <div class="timer-unit">
+          <span class="timer-num" id="t-hours">00</span>
+          <div class="timer-label">Hours</div>
+        </div>
+        <div class="timer-unit">
+          <span class="timer-num" id="t-minutes">00</span>
+          <div class="timer-label">Minutes</div>
+        </div>
+        <div class="timer-unit">
+          <span class="timer-num" id="t-seconds">00</span>
+          <div class="timer-label">Seconds</div>
+        </div>
+      </div>
+
+      <p class="timer-caption">
+        every second with you quietly became my favorite memory.
+      </p>
+    </section>
+
+    <div class="section-deco-bar"></div>
+    <div class="sparkle-divider">✦ ✧ ♡ ✧ ✦</div>
+
+    <!-- ══════════════════════════════════════════
+         3. CUTE LOVE NOTE / STICKY NOTE
+    ══════════════════════════════════════════ -->
+    <section id="sticky-section">
+      <div class="sticky-wrapper">
+        <!-- Extra tapes -->
+        <div class="sticky-tape tape-1"></div>
+        <div class="sticky-tape tape-2"></div>
+
+        <!-- Sparkle deco around the note -->
+        <div class="sticky-sparkles" aria-hidden="true">
+          <span style="top:-18px;left:12px;animation-delay:.3s">✨</span>
+          <span style="top:-20px;right:30px;animation-delay:.9s">⭐</span>
+          <span style="bottom:-16px;right:10px;animation-delay:.6s">💕</span>
+          <span style="bottom:-14px;left:30px;animation-delay:1.2s">✦</span>
+        </div>
+
+        <!-- The sticky note itself -->
+        <div class="sticky-note">
+          hi love,<br><br>
+          this website might just be a small place on the internet,<br>
+          but inside it are tiny pieces of moments<br>
+          that made me smile because of you.
+          <div style="margin-top:14px;font-size:1.3rem">❤ ✨ 🩷</div>
+        </div>
+
+        <!-- Background doodles -->
+        <div class="sticky-doodles" aria-hidden="true">
+          <span style="top:20%;left:-60px;animation-delay:.5s">🌸</span>
+          <span style="top:60%;right:-60px;animation-delay:1s">✦</span>
+          <span style="bottom:10%;left:10%;animation-delay:1.5s">🌷</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-deco-bar"></div>
+    <div class="sparkle-divider">✦ ✧ ♡ ✧ ✦</div>
+
+    <!-- ══════════════════════════════════════════
+         4. SCRAPBOOK MEMORY BOOK
+    ══════════════════════════════════════════ -->
+    <section id="scrapbook-section">
+      <h2 class="section-title">our little memory book <span>♡</span></h2>
+      <p style="font-family:'Patrick Hand',cursive;color:rgba(255,194,209,0.7);font-size:1rem;margin-top:8px;">
+        flip through our pages ↓
+      </p>
+
+      <div class="book-container">
+        <div class="book">
+          <!-- Book Cover Visual -->
+          <div class="book-cover" aria-hidden="true">
+            <div class="book-spine"></div>
+            <div class="book-pages-stack"></div>
+            <!-- Cover title -->
+            <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:2;padding:40px 50px 40px 60px;">
+              <div style="font-size:3.5rem;margin-bottom:12px;">📖</div>
+              <div style="font-family:'Baloo 2',cursive;font-weight:800;font-size:1.3rem;color:#ffc2d1;text-shadow:0 0 12px rgba(255,77,109,0.6);text-align:center;line-height:1.3;">our story ♡</div>
+              <div style="font-family:'Patrick Hand',cursive;font-size:0.85rem;color:rgba(255,194,209,0.6);margin-top:8px;">2024 &amp; beyond</div>
+            </div>
+          </div>
+
+          <!-- PAGE 1 -->
+          <div class="book-page" data-page="1">
+            <div class="page-lines" aria-hidden="true"></div>
+            <!-- Washi tape -->
+            <div class="page-washi" style="background:rgba(255,143,171,0.5);top:22px;left:80px;width:100px;transform:rotate(-3deg);"></div>
+            <div class="page-photo" style="transform:rotate(2deg)">🌸</div>
+            <p class="page-caption">
+              ✦ the day our worlds randomly crossed. ✦<br>
+              <span style="font-size:0.88rem;opacity:.7;font-style:italic;">some meetings feel like fate wearing a disguise.</span>
+            </p>
+            <div class="page-stickers">
+              <span style="bottom:60px;left:20px;font-size:22px;">❤</span>
+              <span style="bottom:55px;right:22px;font-size:18px;">✨</span>
+              <span style="top:30px;right:30px;font-size:20px;">🌸</span>
+              <div class="teddy-wave" style="bottom:30px;right:18px;font-size:1.8rem;">🧸</div>
+            </div>
+            <div class="page-num">1 / 5</div>
+          </div>
+
+          <!-- PAGE 2 -->
+          <div class="book-page" data-page="2">
+            <div class="page-lines" aria-hidden="true"></div>
+            <div class="page-washi" style="background:rgba(255,194,209,0.6);top:18px;right:60px;width:80px;transform:rotate(4deg);"></div>
+            <div class="page-photo" style="transform:rotate(-1.5deg)">💬</div>
+            <p class="page-caption">
+              ✦ the first time talking with you felt strangely comfortable. ✦<br>
+              <span style="font-size:0.88rem;opacity:.7;font-style:italic;">like we had already known each other somewhere else.</span>
+            </p>
+            <div class="page-stickers">
+              <span style="bottom:65px;left:22px;font-size:20px;">💕</span>
+              <span style="top:28px;left:50px;font-size:18px;">🎀</span>
+              <span style="bottom:50px;right:20px;font-size:22px;">⭐</span>
+            </div>
+            <div class="page-num">2 / 5</div>
+          </div>
+
+          <!-- PAGE 3 -->
+          <div class="book-page" data-page="3">
+            <div class="page-lines" aria-hidden="true"></div>
+            <div class="page-washi" style="background:rgba(255,77,109,0.35);bottom:60px;left:30px;width:90px;transform:rotate(-5deg);"></div>
+            <div class="page-photo" style="transform:rotate(1deg)">🌟</div>
+            <p class="page-caption">
+              ✦ the moment i realized you were slowly becoming my favorite person. ✦<br>
+              <span style="font-size:0.88rem;opacity:.7;font-style:italic;">quietly, without any announcement at all.</span>
+            </p>
+            <div class="page-stickers">
+              <span style="bottom:60px;right:20px;font-size:22px;">💗</span>
+              <span style="top:30px;left:28px;font-size:20px;">✦</span>
+              <span style="bottom:80px;left:24px;font-size:18px;">🌷</span>
+              <div class="teddy-wave" style="top:24px;right:20px;font-size:1.8rem;">🧸</div>
+            </div>
+            <div class="page-num">3 / 5</div>
+          </div>
+
+          <!-- PAGE 4 -->
+          <div class="book-page" data-page="4">
+            <div class="page-lines" aria-hidden="true"></div>
+            <div class="page-washi" style="background:rgba(255,143,171,0.4);top:16px;left:100px;width:110px;transform:rotate(2deg);"></div>
+            <div class="page-photo" style="transform:rotate(-2deg)">🌙</div>
+            <p class="page-caption">
+              ✦ one of the many moments i wished time would pause. ✦<br>
+              <span style="font-size:0.88rem;opacity:.7;font-style:italic;">some moments are too good to let go.</span>
+            </p>
+            <div class="page-stickers">
+              <span style="bottom:62px;left:22px;font-size:20px;">💫</span>
+              <span style="bottom:55px;right:22px;font-size:22px;">❤</span>
+              <span style="top:28px;right:28px;font-size:18px;">🩷</span>
+            </div>
+            <div class="page-num">4 / 5</div>
+          </div>
+
+          <!-- PAGE 5 -->
+          <div class="book-page" data-page="5">
+            <div class="page-lines" aria-hidden="true"></div>
+            <div class="page-washi" style="background:rgba(255,77,109,0.4);top:20px;right:50px;width:100px;transform:rotate(-3deg);"></div>
+            <div class="page-photo" style="background:linear-gradient(135deg,#ff4d6d,#ff8fab,#ffc2d1);transform:rotate(1.5deg)">🌈</div>
+            <p class="page-caption">
+              ✦ and this is only the beginning of our story. ✦<br>
+              <span style="font-size:0.88rem;opacity:.7;font-style:italic;">the best chapters are still being written.</span>
+            </p>
+            <div class="page-stickers">
+              <span style="bottom:60px;left:20px;font-size:22px;">🌸</span>
+              <span style="bottom:55px;right:22px;font-size:22px;">💕</span>
+              <span style="top:26px;left:30px;font-size:20px;">✨</span>
+              <div class="teddy-wave" style="bottom:28px;right:16px;font-size:2rem;">🧸</div>
+            </div>
+            <div class="page-num">5 / 5</div>
+          </div>
+
+        </div><!-- /.book -->
+
+        <div class="book-nav">
+          <button class="book-btn" id="book-prev">&#8592; prev page</button>
+          <button class="book-btn" id="book-next">next page &#8594;</button>
+        </div>
+        <div class="page-counter" id="page-counter">page 1 of 5</div>
+      </div>
+    </section>
+
+    <div class="section-deco-bar"></div>
+    <div class="sparkle-divider">✦ ✧ ♡ ✧ ✦</div>
+
+    <!-- ══════════════════════════════════════════
+         5. REASONS I ADORE YOU
+    ══════════════════════════════════════════ -->
+    <section id="reasons-section">
+      <h2 class="section-title" style="text-align:center;">reasons i adore you <span>♡</span></h2>
+
+      <div class="reasons-grid">
+        <div class="reason-note">
+          <span class="note-icon">😄</span>
+          the way you laugh at small things.
+        </div>
+        <div class="reason-note">
+          <span class="note-icon">🌤</span>
+          how you somehow make ordinary days feel warm.
+        </div>
+        <div class="reason-note">
+          <span class="note-icon">💭</span>
+          the way you randomly appear in my thoughts.
+        </div>
+        <div class="reason-note">
+          <span class="note-icon">💬</span>
+          how talking to you never feels tiring.
+        </div>
+        <div class="reason-note">
+          <span class="note-icon">🫶</span>
+          the comfort of simply knowing you&apos;re there.
+        </div>
+        <div class="reason-note">
+          <span class="note-icon">🤫</span>
+          how you make even quiet moments feel nice.
+        </div>
+        <div class="reason-note">
+          <span class="note-icon">🌟</span>
+          the way you make my day better without trying.
+        </div>
+        <div class="reason-note">
+          <span class="note-icon">🫂</span>
+          how you just get me without explanation.
+        </div>
+        <div class="reason-note">
+          <span class="note-icon">🌸</span>
+          the small kindnesses you don&apos;t even notice you do.
+        </div>
+        <div class="reason-note">
+          <span class="note-icon">✨</span>
+          simply the way you are you.
+        </div>
+      </div>
+
+      <!-- Pink blob character -->
+      <div class="blob-char" aria-hidden="true">🩷</div>
+    </section>
+
+    <div class="section-deco-bar"></div>
+    <div class="sparkle-divider">✦ ✧ ♡ ✧ ✦</div>
+
+    <!-- ══════════════════════════════════════════
+         6. LOVE LETTER
+    ══════════════════════════════════════════ -->
+    <section id="letter-section">
+      <div class="letter-wrapper">
+
+        <!-- Deco hearts around the letter -->
+        <div class="letter-deco" aria-hidden="true" style="inset:0;position:absolute;pointer-events:none;">
+          <span style="top:-10px;left:10px;animation-delay:.4s">❤</span>
+          <span style="top:-8px;right:14px;animation-delay:1s">💕</span>
+          <span style="bottom:-8px;left:16px;animation-delay:.7s">🌸</span>
+          <span style="bottom:-10px;right:12px;animation-delay:1.3s">✨</span>
+          <span style="top:40%;left:-28px;animation-delay:.2s">♡</span>
+          <span style="top:55%;right:-28px;animation-delay:.8s">💗</span>
+        </div>
+
+        <div class="letter-paper">
+          <div class="letter-tape" aria-hidden="true"></div>
+          <h3 class="letter-title">a letter for you ♡</h3>
+          <div class="letter-body">hello love,
+
+sometimes i wonder how someone can quietly become
+such an important part of my life.
+
+you appeared like an ordinary person in an ordinary moment,
+but slowly you became the reason so many ordinary days felt beautiful.
+
+i like the way our conversations flow,
+the way time disappears when we talk,
+and the way even silence with you feels peaceful.
+
+if life gives me thousands of moments,
+i hope many of them still include you.
+
+not because life needs to be perfect,
+but because somehow it feels better when you&apos;re in it.</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-deco-bar"></div>
+    <div class="sparkle-divider">✦ ✧ ♡ ✧ ✦</div>
+
+    <!-- ══════════════════════════════════════════
+         7. MINI GAMES
+    ══════════════════════════════════════════ -->
+    <section id="games-section">
+      <h2 class="section-title" style="text-align:center;">tiny games for us <span>♡</span></h2>
+
+      <!-- Tab navigation -->
+      <div class="games-tabs">
+        <button class="game-tab active" data-game="game-catch">catch the hearts 🧺</button>
+        <button class="game-tab" data-game="game-quiz">love quiz 💌</button>
+        <button class="game-tab" data-game="game-memory">memory match ✨</button>
+      </div>
+
+      <!-- GAME 1: Catch Hearts -->
+      <div class="game-area active" id="game-catch">
+        <div class="game-score-display" id="catch-score">Score: 0</div>
+        <canvas id="catch-game-canvas" width="480" height="320"></canvas>
+        <div class="game-win-msg" id="catch-win">
+          🧸 "you caught my heart too." 💕
+        </div>
+        <button class="game-start-btn" id="catch-start">start catching ❤</button>
+      </div>
+
+      <!-- GAME 2: Love Quiz -->
+      <div class="game-area" id="game-quiz">
+        <div class="quiz-card">
+          <div class="quiz-question" id="quiz-question"></div>
+          <div class="quiz-options" id="quiz-opts"></div>
+          <div class="quiz-result" id="quiz-result"></div>
+          <button class="quiz-next-btn" id="quiz-next">next question &#8594;</button>
+        </div>
+      </div>
+
+      <!-- GAME 3: Memory Match -->
+      <div class="game-area" id="game-memory">
+        <p style="font-family:'Patrick Hand',cursive;color:rgba(255,194,209,0.8);margin-bottom:16px;">
+          flip cards to find matching pairs ♡
+        </p>
+        <div class="memory-grid" id="memory-grid"></div>
+        <div class="memory-win-msg" id="memory-win">
+          🌸 "you remembered every piece of my heart." 💕
+        </div>
+        <div class="cheer-char" id="memory-cheer">🧸🐰🩷</div>
+        <button class="game-start-btn" id="memory-restart" style="margin-top:12px;">play again &#8635;</button>
+      </div>
+    </section>
+
+    <div class="section-deco-bar"></div>
+    <div class="sparkle-divider">✦ ✧ ♡ ✧ ✦</div>
+
+    <!-- ══════════════════════════════════════════
+         8. OUR SONG
+    ══════════════════════════════════════════ -->
+    <section id="song-section">
+      <h2 class="section-title">our song <span>♡</span></h2>
+
+      <p class="song-quote">
+        some songs don&apos;t just play,<br>
+        they remind us of someone.
+      </p>
+
+      <div class="vinyl-player" aria-hidden="true">
+        <div class="vinyl-record"></div>
+        <div class="vinyl-needle"></div>
+      </div>
+
+      <div class="now-playing-badge">
+        <div class="now-dot"></div>
+        Now Playing
+      </div>
+
+      <div class="song-title">Best Part</div>
+      <div class="song-artist">Daniel Caesar ft. H.E.R.</div>
+
+      <div class="spotify-embed">
+        <iframe
+          id="spotify-hidden"
+          style="border-radius:12px"
+          src="https://open.spotify.com/embed/track/1Q7EgiMOuwDcB0PJC6AzON?utm_source=generator&theme=0"
+          width="100%"
+          height="152"
+          frameborder="0"
+          allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+          loading="lazy"
+          title="Best Part - Daniel Caesar ft. H.E.R.">
+        </iframe>
+      </div>
+    </section>
+
+    <div class="section-deco-bar"></div>
+    <div class="sparkle-divider">✦ ✧ ♡ ✧ ✦</div>
+
+    <!-- ══════════════════════════════════════════
+         9. FUTURE WISH JAR
+    ══════════════════════════════════════════ -->
+    <section id="jar-section">
+      <h2 class="section-title">little dreams with you <span>♡</span></h2>
+      <p style="font-family:'Patrick Hand',cursive;color:rgba(255,194,209,0.75);font-size:1rem;margin-top:8px;margin-bottom:0;">
+        click the jar to release a little wish ✨
+      </p>
+
+      <div class="jar-wrapper" id="jar-wrap" role="button" aria-label="Click to release a wish" tabindex="0">
+        <span class="jar-svg-wrap" aria-hidden="true">🫙</span>
+        <div class="jar-bunny" aria-hidden="true">🐰</div>
+      </div>
+
+      <p style="font-family:'Patrick Hand',cursive;color:rgba(255,194,209,0.6);font-size:0.9rem;margin-top:8px;">
+        keep clicking for more wishes ♡
+      </p>
+    </section>
+
+    <div class="section-deco-bar"></div>
+    <div class="sparkle-divider">✦ ✧ ♡ ✧ ✦</div>
+
+    <!-- ══════════════════════════════════════════
+         10. SECRET HEART MESSAGE
+    ══════════════════════════════════════════ -->
+    <section id="secret-section">
+      <h2 class="section-title">a secret for you <span>♡</span></h2>
+      <p class="secret-prompt">click to unlock a secret.</p>
+
+      <div class="heart-lock-wrap" id="heart-lock-wrap" role="button" aria-label="Unlock secret message" tabindex="0">
+        <span class="heart-lock" id="heart-lock" aria-hidden="true">🔒</span>
+      </div>
+
+      <div class="secret-reveal" id="secret-reveal">
+        "out of everyone in this world,<br>
+        i&apos;m really glad i met you."<br><br>
+        <span style="font-size:1.6rem;">❤ 💕 🩷</span>
+      </div>
+    </section>
+
+    <div class="section-deco-bar"></div>
+    <div class="sparkle-divider">✦ ✧ ♡ ✧ ✦</div>
+
+    <!-- ══════════════════════════════════════════
+         11. FINAL MESSAGE
+    ══════════════════════════════════════════ -->
+    <section id="final-section">
+      <div class="final-hearts" id="final-hearts" aria-hidden="true"></div>
+
+      <div class="final-msg">
+meeting you was never part of my plans.
+
+but somehow,
+you became one of the most beautiful things
+that ever happened to me.
+      </div>
+
+      <div class="final-thankyou">
+        thank you for existing in my life. ❤
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         12. BRAND CLOSING PAGE
+    ══════════════════════════════════════════ -->
+    <section id="closing-section">
+      <div class="closing-hearts" id="closing-hearts" aria-hidden="true"></div>
+
+      <span class="glow-heart" aria-hidden="true">❤</span>
+      <div class="brand-name">Maison Cherisse &ndash; Made for Two</div>
+      <div class="brand-tagline">a little corner on the internet where love stories live.</div>
+
+      <div style="margin-top:48px;font-family:'Patrick Hand',cursive;font-size:0.9rem;color:rgba(255,194,209,0.35);letter-spacing:1px;">
+        &copy; 2026 &bull; with love &bull; always
+      </div>
+    </section>
+
+  </div><!-- /#main-content -->
+
+  <!-- ══════════════════════════════════════════
+       FLOATING MUSIC PLAYER UI
+  ══════════════════════════════════════════ -->
+  <div id="music-player-ui" role="complementary" aria-label="Now playing">
+    <span class="music-icon" aria-hidden="true">🎵</span>
+    <div class="music-info">
+      <div class="music-track">Best Part</div>
+      <div class="music-artist">Daniel Caesar ft. H.E.R.</div>
+    </div>
+    <button class="music-toggle" id="music-toggle-btn" aria-label="Pause/play">⏸</button>
+  </div>
+
+</body>
+</html>
